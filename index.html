@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML All Tags Demo</title>
+
+<style>
+
+html{
+    scroll-behavior:smooth;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(
+        135deg,
+        #ffd6e8,
+        #e9d5ff,
+        #c7d2fe,
+        #d1fae5
+    );
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#8b5cf6,#c084fc);
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+nav{
+    background:#fff0f6;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+    margin:0 15px;
+}
+
+nav a:hover{
+    color:#8b5cf6;
+}
+
+section{
+    background:#fff0f6;
+    margin:20px;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+article{
+    background:#f5eaff;
+    margin:20px;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+aside{
+    background:#ecfff3;
+    margin:20px;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+h2{
+    color:#8b5cf6;
+    margin-bottom:15px;
+}
+
+h3{
+    color:#7c3aed;
+    margin-bottom:10px;
+}
+
+ul,ol{
+    margin-left:30px;
+}
+
+figure{
+    text-align:center;
+}
+
+img{
+    width:300px;
+    max-width:100%;
+    border-radius:15px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table,th,td{
+    border:1px solid #ccc;
+}
+
+th{
+    background:#e9d5ff;
+}
+
+th,td{
+    padding:12px;
+    text-align:center;
+}
+
+input,
+textarea,
+select{
+    width:100%;
+    padding:10px;
+    margin:8px 0 15px;
+    border:1px solid #ccc;
+    border-radius:10px;
+}
+
+button{
+    background:#8b5cf6;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#7c3aed;
+}
+
+audio{
+    width:100%;
+    max-width:500px;
+}
+
+/* Video Card */
+
+.video-card{
+    position:relative;
+    display:block;
+    max-width:800px;
+    margin:auto;
+    text-decoration:none;
+}
+
+.video-card img{
+    width:100%;
+    border-radius:20px;
+    display:block;
+}
+
+.play-btn{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    background:rgba(255,255,255,0.85);
+    text-align:center;
+    line-height:90px;
+    font-size:45px;
+    color:red;
+    font-weight:bold;
+}
+
+footer{
+    background:#8b5cf6;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>HTML All Tags Demo</h1>
+    <p>Web Page</p>
+</header>
+
+<nav>
+    <a href="#lists">Lists</a>
+    <a href="#images">Images</a>
+    <a href="#table">Table</a>
+    <a href="#form">Form</a>
+    <a href="#audio">Audio</a>
+    <a href="#video">Video</a>
+</nav>
+
+<section>
+    <h2>Text Formatting Tags</h2>
+
+    <p><b>Bold Text</b></p>
+    <p><i>Italic Text</i></p>
+    <p><u>Underlined Text</u></p>
+    <p><strong>Strong Text</strong></p>
+    <p><em>Emphasized Text</em></p>
+    <p><mark>Highlighted Text</mark></p>
+    <p>H<sub>2</sub>O</p>
+    <p>X<sup>2</sup></p>
+</section>
+
+<section id="lists">
+    <h2>Lists</h2>
+
+    <h3>Unordered List</h3>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+    <h3>Ordered List</h3>
+    <ol>
+        <li>Learn HTML</li>
+        <li>Learn CSS</li>
+        <li>Learn JavaScript</li>
+    </ol>
+</section>
+
+<article>
+    <h2>Article Tag</h2>
+    <p>This is an article section.</p>
+</article>
+
+<aside>
+    <h2>Aside Tag</h2>
+    <p>This is sidebar content.</p>
+</aside>
+
+<section id="images">
+    <h2>Image Tag</h2>
+
+    <figure>
+        <img src="https://w0.peakpx.com/wallpaper/429/506/HD-wallpaper-best-virat-kohli-collage-king-kohli-sports.jpg"
+             alt="Virat Kohli">
+
+        <figcaption>Virat Kohli</figcaption>
+    </figure>
+</section>
+
+<section id="table">
+    <h2>Table Tag</h2>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Course</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Divya</td>
+            <td>Web Development</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Sasi</td>
+            <td>Java</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Ravi</td>
+            <td>Python</td>
+        </tr>
+    </table>
+</section>
+
+<section id="form">
+    <h2>Form Tags</h2>
+
+    <form>
+
+        <label>Name</label>
+        <input type="text" placeholder="Enter Name">
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter Email">
+
+        <label>Password</label>
+        <input type="password">
+
+        <label>Date</label>
+        <input type="date">
+
+        <label>Course</label>
+
+        <select>
+            <option>B.Tech</option>
+            <option>M.Tech</option>
+            <option>MCA</option>
+        </select>
+
+        <label>Address</label>
+        <textarea rows="4"></textarea>
+
+        <button type="submit">Submit</button>
+
+    </form>
+</section>
+
+<section id="audio">
+    <h2>Audio Player</h2>
+
+    <audio controls>
+        <source src="audio.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <p>Place an MP3 file named <b>audio.mp3</b> in your project folder.</p>
+</section>
+
+<section id="video">
+    <h2>YouTube Video</h2>
+
+    <a href="https://www.youtube.com/watch?v=Ws4xN4ukEXE"
+       target="_blank"
+       class="video-card">
+
+        <img src="https://img.youtube.com/vi/Ws4xN4ukEXE/maxresdefault.jpg"
+             alt="HTML Tutorial Video">
+
+        <div class="play-btn">▶</div>
+
+    </a>
+
+</section>
+
+<footer>
+    <p>© 2026 HTML All Tags Demo</p>
+</footer>
+
+</body>
+</html>
